@@ -1,16 +1,15 @@
-Source: raspi-config
+Source: raspi-config-vendor
 Section: utils
 Priority: optional
-Maintainer: Serge Schneider <serge@raspberrypi.com>
+Maintainer: Main Tainer <maintainer@example.com>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.3.0
-Vcs-Git: https://github.com/RPi-Distro/raspi-config.git
-Vcs-Browser: https://github.com/RPi-Distro/raspi-config
+Vcs-Git: https://github.com/raspberrypi/raspi-config-vendor-template.git
+Vcs-Browser: https://github.com/raspberrypi/raspi-config-vendor-template
 
-Package: raspi-config
+Package: raspi-config-vendor
 Architecture: all
-Depends: ${misc:Depends}, whiptail, parted, lua5.1, alsa-utils, psmisc,
- raspi-utils, dconf-cli, bsdextrautils
+Depends: ${misc:Depends}, lua5.1
 Recommends: iw
-Description: Raspberry Pi configuration tool
- A simple configuration tool for common Raspberry Pi administrative tasks
+Description: Raspberry Pi configuration tool (vendor version)
+ A simple configuration tool for managing embedded interfaces on Raspberry Pi devices.
